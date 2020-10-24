@@ -358,3 +358,9 @@
 		<Electrifiable/>
 	</Values>
 </Asset>
+
+<Group>
+<Groups>
+<Group>
+<Assets>
+<Asset>
