@@ -1,0 +1,1 @@
+In dem Wiki könnte man gut Ideen für die Verwendung hinterlegen :)
